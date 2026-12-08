@@ -17,7 +17,7 @@ GEMINI_API_KEY = os.environ.get("GEMINI_API_KEY")
 NOTION_API_KEY = os.environ.get("NOTION_API_KEY")
 GITHUB_REPOSITORY = os.environ.get("GITHUB_REPOSITORY", "tukanggo/ai-video-pipeline")
 DATABASE_ID = os.environ.get("NOTION_DATABASE_ID", "401e3e5446a9805ea91ddcbb6942de7a")
-MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-2.5-flash")
+MODEL_NAME = os.environ.get("GEMINI_MODEL", "gemini-3.6-flash")
 
 if not GEMINI_API_KEY:
     raise ValueError("❌ 错误：未检测到 GEMINI_API_KEY 环境变量，请在环境变量或 Secrets 中配置。")
